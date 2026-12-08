@@ -232,6 +232,7 @@ a{color:var(--accent)}
 <nav class="tabbar">
   <button class="tbtn active" data-tab="study"><span>🎯</span>Учить</button>
   <button class="tbtn" data-tab="list"><span>📋</span>Карточки</button>
+  <button class="tbtn" data-tab="guide"><span>📚</span>Справочник</button>
   <button class="tbtn" data-tab="settings"><span>⚙️</span>Настройки</button>
 </nav>
 
@@ -475,6 +476,7 @@ function applyTheme(){
 
 // ---------- вкладки ----------
 function switchTab(name){
+  if(name==="guide"){location.href="./spravochnik.html";return;}
   document.querySelectorAll(".tbtn").forEach(b=>b.classList.toggle("active",b.dataset.tab===name));
   document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t.id==="tab-"+name));
   if(name==="list")renderList();
