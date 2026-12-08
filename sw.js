@@ -1,5 +1,5 @@
 // Карточки 76п — офлайн-кэш (stale-while-revalidate)
-const CACHE = "nto76-v3";
+const CACHE = "nto76-v4";
 const ASSETS = ["./", "./index.html", "./spravochnik.html"];
 
 self.addEventListener("install", (e) => {
